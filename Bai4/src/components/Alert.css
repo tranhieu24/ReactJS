@@ -1,0 +1,56 @@
+/* Base */
+.alert {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+
+  padding: 15px 20px;
+  border-radius: 6px;
+  border: 1px solid;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+
+  min-width: 250px;
+
+  opacity: 0;
+  transform: translateY(-20px);
+  transition: all 0.3s ease;
+}
+
+/* Khi hiện */
+.alert.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* SUCCESS */
+.alert-success {
+  background-color: #d4edda;
+  border-color: #28a745;
+  color: #155724;
+}
+
+/* WARNING */
+.alert-warning {
+  background-color: #fff3cd;
+  border-color: #ffc107;
+  color: #856404;
+}
+
+/* ERROR */
+.alert-error {
+  background-color: #f8d7da;
+  border-color: #dc3545;
+  color: #721c24;
+}
+
+/* Close button */
+.close-btn {
+  background: none;
+  border: none;
+  font-size: 18px;
+  cursor: pointer;
+}
